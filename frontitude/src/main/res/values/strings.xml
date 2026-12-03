@@ -40,7 +40,6 @@
   <string name="calendar_accountsync_status_syncisoff">Sync is OFF</string>
   <string name="common_all_error_h1_youreusingoffline">You\'re using Offline+</string>
   <string name="common_button_disable">Disable</string>
-  <string name="common_button_notnow">Not now</string>
   <string name="common_button_ok">OK</string>
   <string name="common_button_skip">Skip</string>
   <string name="common_button_synchronize">Synchronize</string>

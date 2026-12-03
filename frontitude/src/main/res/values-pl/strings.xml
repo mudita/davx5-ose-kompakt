@@ -2,8 +2,8 @@
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
   <string name="calendar_accountsync_button_synchronizenow">Synchronizuj teraz</string>
   <string name="calendar_accountsync_dialog_body_nothingwillsynchronizewithyour">Nic nie będzie synchronizować się z Twoim kontem Google</string>
-  <string name="calendar_accountsync_dialog_body_sharecalendarandeventsbetween">Udostępniaj kalendarz i wydarzenia między swoim połączonym kontem Google a Kompaktem</string>
-  <string name="calendar_accountsync_dialog_body_sharecontactsbetweenyourlinked">Udostępniaj kontakty między swoim połączonym kontem Google a Kompaktem</string>
+  <string name="calendar_accountsync_dialog_body_sharecalendarandeventsbetween">Udostępniaj kalendarz i wydarzenia między swoim połączonym kontem Google a Kompakt </string>
+  <string name="calendar_accountsync_dialog_body_sharecontactsbetweenyourlinked">Udostępniaj kontakty między swoim połączonym kontem Google a Kompakt</string>
   <string name="calendar_accountsync_dialog_body_synchronizenowtoimportyourselected">Zsynchronizuj teraz, aby zaimportować wybrane dane Google</string>
   <string name="calendar_accountsync_dialog_body_youcannowimportselectedgoogle">Możesz teraz zaimportować wybrane dane Google</string>
   <string name="calendar_accountsync_dialog_body_youwontseedatafromyourgoogle">Nie będziesz już widzieć danych ze swojego konta Google</string>
@@ -40,7 +40,6 @@
   <string name="calendar_accountsync_status_syncisoff">Synchronizacja wyłączona</string>
   <string name="common_all_error_h1_youreusingoffline">Używasz trybu Offline+</string>
   <string name="common_button_disable">Wyłącz</string>
-  <string name="common_button_notnow">Nie teraz</string>
   <string name="common_button_ok">OK</string>
   <string name="common_button_skip">Pomiń</string>
   <string name="common_button_synchronize">Synchronizuj</string>
