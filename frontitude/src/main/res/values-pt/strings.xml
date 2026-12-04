@@ -40,7 +40,6 @@
   <string name="calendar_accountsync_status_syncisoff">Sincronização desativada</string>
   <string name="common_all_error_h1_youreusingoffline">Está a utilizar Offline+</string>
   <string name="common_button_disable">Desativar</string>
-  <string name="common_button_notnow">Agora não</string>
   <string name="common_button_ok">OK</string>
   <string name="common_button_skip">Ignorar</string>
   <string name="common_button_synchronize">Sincronizar</string>
