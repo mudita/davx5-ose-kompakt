@@ -43,6 +43,7 @@
   <string name="common_button_ok">OK</string>
   <string name="common_button_skip">Přeskoč</string>
   <string name="common_button_synchronize">Synchronizovat</string>
+  <string name="common_cta_button_linkanaccount">Propojit účet</string>
   <string name="common_dialog_button_cancel">Zrušit</string>
   <string name="common_dialog_button_enable">Povolit</string>
   <string name="common_dialog_button_later">Později</string>

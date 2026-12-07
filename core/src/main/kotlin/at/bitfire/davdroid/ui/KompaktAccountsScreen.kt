@@ -18,7 +18,6 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.Scaffold
@@ -172,7 +171,6 @@ fun KompaktAccountsScreen(
     }
 }
 
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun KompaktLinkAccountScreen(
     onAddAccount: () -> Unit,
@@ -278,7 +276,7 @@ private fun KompaktLinkAccountScreen(
                         shape = RoundedCornerShape(12.dp)
                     ) {
                         TextMMD(
-                            text = stringResource(RFrontitude.string.calendar_accountsync_dialog_button_linkaccount),
+                            text = stringResource(RFrontitude.string.common_cta_button_linkanaccount),
                             style = KompaktTypography900.titleMedium
                         )
                     }

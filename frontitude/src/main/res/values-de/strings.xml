@@ -43,6 +43,7 @@
   <string name="common_button_ok">OK</string>
   <string name="common_button_skip">Auslassen</string>
   <string name="common_button_synchronize">Synchronisieren</string>
+  <string name="common_cta_button_linkanaccount">Ein Konto verknüpfen</string>
   <string name="common_dialog_button_cancel">Abbrechen</string>
   <string name="common_dialog_button_enable">Aktivieren</string>
   <string name="common_dialog_button_later">Später</string>
