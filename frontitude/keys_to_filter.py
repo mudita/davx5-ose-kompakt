@@ -55,6 +55,7 @@ filter_keys = [
     'calendar_accountsync_status_settingupyouraccount',
     'calendar_accountsync_status_syncisoff',
     'common_all_error_h1_youreusingoffline',
+    'common_cta_button_linkanaccount',
     'common_button_disable',
     'common_button_ok',
     'common_button_skip',
