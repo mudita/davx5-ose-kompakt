@@ -14,16 +14,13 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.viewmodel.compose.viewModel
-import at.bitfire.davdroid.R
 import com.mudita.frontitude.R as RFrontitude
 import at.bitfire.davdroid.ui.KompaktTypography900
-import at.bitfire.davdroid.ui.composable.KompaktFramedIcon
 import at.bitfire.davdroid.ui.composable.KompaktTheme
 import com.mudita.mmd.components.buttons.ButtonMMD
 import com.mudita.mmd.components.progress_indicator.CircularProgressIndicatorMMD
@@ -34,7 +31,7 @@ import com.mudita.mmd.components.text.TextMMD
  * the account is being configured (resource detection).
  *
  * Restyles both the in-progress and the failure states to match the other Kompakt e-ink login screens:
- * a framed Google icon, a status line and either an [CircularProgressIndicatorMMD] (while configuring)
+ * a status line and either an [CircularProgressIndicatorMMD] (while configuring)
  * or a "Try again" button (on failure). Retry goes back to the login-details step, which re-runs the
  * whole Google sign-in.
  */
@@ -73,7 +70,6 @@ fun KompaktDetectResourcesPageContent(
             horizontalAlignment = Alignment.CenterHorizontally,
             verticalArrangement = Arrangement.spacedBy(16.dp)
         ) {
-            KompaktFramedIcon(painter = painterResource(R.drawable.ic_google_g))
             TextMMD(
                 text = stringResource(RFrontitude.string.calendar_accountsync_error_h1_couldntsetupyouraccount),
                 style = KompaktTypography900.labelMedium,
@@ -94,7 +90,7 @@ fun KompaktDetectResourcesPageContent(
 }
 
 /**
- * Centered "Setting up your account…" progress UI (framed Google icon + status line + spinner).
+ * Centered "Setting up your account…" progress UI (status line + spinner).
  * Shown while the account is being configured — during resource detection and while the Kompakt
  * login flow waits for collection discovery to finish before navigating on.
  */
@@ -110,7 +106,6 @@ fun KompaktSetupProgress(modifier: Modifier = Modifier) {
             horizontalAlignment = Alignment.CenterHorizontally,
             verticalArrangement = Arrangement.spacedBy(16.dp)
         ) {
-            KompaktFramedIcon(painter = painterResource(R.drawable.ic_google_g))
             TextMMD(
                 text = stringResource(RFrontitude.string.calendar_accountsync_status_settingupyouraccount),
                 style = KompaktTypography900.labelMedium,
