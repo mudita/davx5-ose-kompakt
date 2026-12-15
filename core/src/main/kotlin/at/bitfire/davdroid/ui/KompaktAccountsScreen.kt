@@ -45,7 +45,6 @@ import com.mudita.frontitude.R as RFrontitude
 import at.bitfire.davdroid.sync.KompaktOfflineCause
 import at.bitfire.davdroid.ui.account.KompaktLinkedAccountModel.EntryFlow
 import at.bitfire.davdroid.ui.account.KompaktLinkedAccountScreen
-import at.bitfire.davdroid.ui.composable.KompaktFramedIcon
 import at.bitfire.davdroid.ui.composable.KompaktNoInternetSheet
 import at.bitfire.davdroid.ui.composable.KompaktOfflinePlusLinkingSheet
 import at.bitfire.davdroid.ui.composable.KompaktTheme
@@ -231,36 +230,23 @@ private fun KompaktLinkAccountScreen(
 
                 Column(
                     horizontalAlignment = Alignment.CenterHorizontally,
-                    verticalArrangement = Arrangement.spacedBy(16.dp),
+                    verticalArrangement = Arrangement.spacedBy(8.dp),
                     modifier = Modifier
                         .fillMaxWidth()
                         .padding(horizontal = 16.dp)
                 ) {
-                    KompaktFramedIcon(
-                        painter = painterResource(R.drawable.ic_google_g),
-                        boxSize = 64.dp,
-                        cornerRadius = 13.dp,
-                        iconSize = 37.dp
-                    )
-
-                    Column(
-                        horizontalAlignment = Alignment.CenterHorizontally,
-                        verticalArrangement = Arrangement.spacedBy(8.dp),
+                    TextMMD(
+                        text = stringResource(RFrontitude.string.calendar_accountsync_dialog_h1_linkagoogleaccount),
+                        style = KompaktTypography900.titleMedium,
+                        textAlign = TextAlign.Center,
                         modifier = Modifier.fillMaxWidth()
-                    ) {
-                        TextMMD(
-                            text = stringResource(RFrontitude.string.calendar_accountsync_dialog_h1_linkagoogleaccount),
-                            style = KompaktTypography900.titleMedium,
-                            textAlign = TextAlign.Center,
-                            modifier = Modifier.fillMaxWidth()
-                        )
-                        TextMMD(
-                            text = stringResource(RFrontitude.string.settings_twowaygoogle_body_synchronizeyourcalendarandcontacts),
-                            style = KompaktTypography500.bodyMedium,
-                            textAlign = TextAlign.Center,
-                            modifier = Modifier.fillMaxWidth()
-                        )
-                    }
+                    )
+                    TextMMD(
+                        text = stringResource(RFrontitude.string.settings_twowaygoogle_body_synchronizeyourcalendarandcontacts),
+                        style = KompaktTypography500.bodyMedium,
+                        textAlign = TextAlign.Center,
+                        modifier = Modifier.fillMaxWidth()
+                    )
                 }
 
                 Spacer(modifier = Modifier.weight(1f))

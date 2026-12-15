@@ -9,7 +9,6 @@ import android.app.Activity
 import android.content.Intent
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
-import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
@@ -29,7 +28,6 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
-import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
@@ -46,7 +44,6 @@ import at.bitfire.davdroid.sync.KompaktSyncService
 import at.bitfire.davdroid.ui.KompaktTypography900
 import at.bitfire.davdroid.ui.account.KompaktLinkedAccountModel.EntryFlow
 import at.bitfire.davdroid.ui.account.KompaktLinkedAccountModel.EntryPhase
-import at.bitfire.davdroid.ui.composable.KompaktFramedIcon
 import at.bitfire.davdroid.ui.composable.KompaktMessageSheet
 import at.bitfire.davdroid.ui.composable.KompaktModalSheet
 import at.bitfire.davdroid.ui.composable.KompaktNoInternetSheet
@@ -426,24 +423,17 @@ fun KompaktLinkedAccountContent(
 
 @Composable
 private fun AccountHeader(email: String) {
-    Column(
-        horizontalAlignment = Alignment.CenterHorizontally,
-        verticalArrangement = Arrangement.spacedBy(16.dp),
+    TextMMD(
+        text = email,
+        style = KompaktTypography900.labelMedium,
+        textAlign = TextAlign.Center,
+        maxLines = 1,
+        overflow = TextOverflow.Ellipsis,
         modifier = Modifier
             .fillMaxWidth()
             .padding(top = 24.dp, bottom = 32.dp)
             .padding(horizontal = 16.dp)
-    ) {
-        KompaktFramedIcon(painter = painterResource(R.drawable.ic_google_g))
-        TextMMD(
-            text = email,
-            style = KompaktTypography900.labelMedium,
-            textAlign = TextAlign.Center,
-            maxLines = 1,
-            overflow = TextOverflow.Ellipsis,
-            modifier = Modifier.fillMaxWidth()
-        )
-    }
+    )
 }
 
 /** Confirming dismisses too, so an [onDismiss] that records the offer having been made runs on both paths. */
@@ -464,7 +454,6 @@ private fun ConsentDialog(
             if (isCalendar) RFrontitude.string.calendar_accountsync_dialog_body_sharecalendarandeventsbetween
             else RFrontitude.string.calendar_accountsync_dialog_body_sharecontactsbetweenyourlinked
         ),
-        icon = painterResource(R.drawable.ic_google_g),
         confirmLabel = stringResource(
             if (isCalendar) RFrontitude.string.calendar_accountsync_dialog_button_enablecalendarsync
             else RFrontitude.string.calendar_accountsync_dialog_button_enablecontactsync
